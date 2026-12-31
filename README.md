@@ -65,7 +65,8 @@ LiteMD 是一款 Windows 优先的轻量本地 Markdown 阅读器。支持同窗
     npm install
     npx tauri dev
 
-运行前端类型检查和 Rust 单元测试：
+运行前端类型检查、前端回归测试和 Rust 单元测试：
 
     npm run check
+    npm run test:unit
     cargo test --manifest-path src-tauri/Cargo.toml --lib
